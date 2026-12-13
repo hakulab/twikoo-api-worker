@@ -1,7 +1,6 @@
 akismet
 artalk
 axios
-cachix
 chevereto
 connrefused
 cravatar

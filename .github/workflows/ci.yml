@@ -15,24 +15,26 @@ concurrency:
 
 jobs:
   nix:
+    permissions:
+      contents: read
+      id-token: write
     uses: hakulab/devkit/.github/workflows/nix.yml@v7
     with:
       macos: false
-    secrets:
-      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
   node:
     permissions:
       contents: read
       id-token: write
     uses: hakulab/devkit/.github/workflows/node.yml@v7
-    secrets:
-      CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
   worker:
     name: Worker Check
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
 
     steps:
       - name: Checkout
