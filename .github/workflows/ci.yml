@@ -18,13 +18,13 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: hakulab/devkit/.github/workflows/nix.yml@v11
+    uses: hakulab/devkit/.github/workflows/nix.yml@v12
 
   node:
     permissions:
       contents: read
       id-token: write
-    uses: hakulab/devkit/.github/workflows/node.yml@v11
+    uses: hakulab/devkit/.github/workflows/node.yml@v12
 
   worker:
     name: Worker Check
@@ -41,7 +41,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v11
+        uses: hakulab/devkit/.github/actions/setup-nix@v12
 
       - name: Install dependencies
         run: nix develop -c pnpm install --frozen-lockfile
@@ -64,4 +64,4 @@ jobs:
 
     steps:
       - name: Check results
-        uses: hakulab/devkit/.github/actions/ci-result@v11
+        uses: hakulab/devkit/.github/actions/ci-result@v12
