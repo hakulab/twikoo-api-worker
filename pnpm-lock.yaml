@@ -2481,8 +2481,8 @@ packages:
     resolution: {integrity: sha512-FlRJzgFYqSz1blKyN39Jhy/WdK3VuyFkn2+naKJfpwWcSpLF0F9AqSzPAtgorb5/Ezs8sLmFSCuaqFcCw+uIWw==}
     engines: {node: '>=10'}
 
-  tencentcloud-sdk-nodejs-tms@4.1.375:
-    resolution: {integrity: sha512-jbW/ioOjJMndUhTI2X0pulKMf/B3u6hH6xz431PqHMYmmMIhfKpBmvymEw7iqM69HO+S3Z6xvG+MoIUU5SHnNg==}
+  tencentcloud-sdk-nodejs-tms@4.1.376:
+    resolution: {integrity: sha512-zN3K14GkpnU4SqjSzJcfktQdAisR5CBlsXvtleTjmdas1mQN07mF28bj9VIaj8XTPRkL53rJh4Vga/dn/iv6gQ==}
     engines: {node: '>=10'}
 
   tinybench@6.2.6:
@@ -4777,7 +4777,7 @@ snapshots:
       - encoding
       - supports-color
 
-  tencentcloud-sdk-nodejs-tms@4.1.375(supports-color@10.2.2):
+  tencentcloud-sdk-nodejs-tms@4.1.376(supports-color@10.2.2):
     dependencies:
       tencentcloud-sdk-nodejs-common: 4.1.220(supports-color@10.2.2)
       tslib: 1.13.0
@@ -4852,7 +4852,7 @@ snapshots:
       jsdom: 22.1.0(supports-color@10.2.2)
       marked: 4.3.0
       nodemailer: 9.1.1
-      tencentcloud-sdk-nodejs-tms: 4.1.375(supports-color@10.2.2)
+      tencentcloud-sdk-nodejs-tms: 4.1.376(supports-color@10.2.2)
       xml2js: 0.6.2
     transitivePeerDependencies:
       - bufferutil
